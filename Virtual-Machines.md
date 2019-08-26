@@ -19,4 +19,4 @@ _$ gcloud beta compute --project=labchal1 instances create instance-1 --zone=us-
 ## gcloud command delete VM
 ### _$ gcloud compute instances delte wordpress-1-vm_
 ## Get details of the instance
-_### $ gcloud compute instances describe instance-1_
+### $ gcloud compute instances describe instance-1_
