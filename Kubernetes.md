@@ -8,7 +8,7 @@
 
 questions.
 
-What action is performed by the gcloud config configurations create command? Select the most appropriate response.
+**What action is performed by the gcloud config configurations create command? Select the most appropriate response.**
 A Activate a new configuration
 B Create and activate a new configuration
 C Create a new configuration
@@ -45,7 +45,7 @@ Video for reference: Managing App Engine Resources
 
 
 
-7.Which of the following is NOT a way that we can split traffic in App Engine?
+**7.Which of the following is NOT a way that we can split traffic in App Engine?**
 
 ABy zone
 
@@ -68,7 +68,7 @@ App Engine traffic can be split by cookie, by IP address, and at random. We cann
 Video for reference: Managing App Engine Resources
 
 INCORRECT
-9.What action is performed by the gcloud config configurations create command? Select the most appropriate response.
+**9.What action is performed by the gcloud config configurations create command? Select the most appropriate response.**
 
 A Activate a new configuration
 
@@ -80,7 +80,7 @@ D Activate an existing configuration
 
 
 INCORRECT
-17.Which of the following statements are true concerning static IP addresses? Select the most appropriate response.
+**17.Which of the following statements are true concerning static IP addresses? Select the most appropriate response.**
 
 A With a static internal IP address, we can specify the IP address or let Google select an IP address from the range.
 
@@ -120,7 +120,7 @@ Video for reference: Managing Networking Resources
 
 
 INCORRECT
-18. What action is performed by the gcloud config list command? Select the most appropriate response.
+**18. What action is performed by the gcloud config list command? Select the most appropriate response.**
 
 A  List the settings for the active configuration
 
