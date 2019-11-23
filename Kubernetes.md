@@ -1,3 +1,3 @@
 
 # Kubernetes Architecture
-![Kubernetes Architecture](https://www.google.com/search?safe=active&biw=1920&bih=940&tbm=isch&sxsrf=ACYBGNS2xGwhG0c0r-W5Vll11TUi4qoKCA%3A1574528152464&sa=1&ei=mGTZXanOG6mChbIP_t2I2Ao&q=kubernetes+controllers&oq=kubernetes+controllers&gs_l=img.3..0j0i24j0i10i24.15175.20965..21062...2.0..0.94.974.16......0....1..gws-wiz-img.......35i39j0i67j0i8i30.DFnL7Mg2Pg4&ved=0ahUKEwip-ty55oDmAhUpQUEAHf4uAqsQ4dUDCAc&uact=5#imgrc=lR1eZirf05YzMM:)
+![](https://images.app.goo.gl/xDfWkf4k6Arbo6HM7)
