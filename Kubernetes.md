@@ -142,3 +142,5 @@ This command lists the settings for the active configuration.
 
 Video for reference: Cloud SDK Configurations
 
+![](https://documentcloud.adobe.com/link/track?uri=urn:aaid:scds:US:5f7379e6-8331-4b90-ac64-691190c06ad3)
+
