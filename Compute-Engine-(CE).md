@@ -25,3 +25,14 @@ Google bills in second-level increments. You pay only for the compute time that 
 ### Shielded VM images
  offer security features like UEFI-compliant firmware, Secure Boot, and vTPM-protected Measured Boot. Compute Engine automatically starts the VM instance after you create it.
 
+
+### Turn on Secure Boot  
+Secure boot helps protect your VM instances against boot-level and kernel-level malware and rootkits.
+
+### Turn on vTPM  
+Virtual Trusted Platform Module (vTPM) validates your guest VM pre-boot and boot integrity, and offers key generation and protection
+
+### Turn on Integrity Monitoring 
+Integrity monitoring lets you monitor and verify the runtime boot integrity of your shielded VM instances using Stackdriver reports. 
+Note: requires vTPM to be enabled.
+
