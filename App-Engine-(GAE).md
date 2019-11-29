@@ -42,5 +42,16 @@ The flexible environment is optimal for applications with the following characte
 
 
 
+## gcloud app services set-traffic
+
+
+_gcloud app services set-traffic [SERVICES …] --splits=SPLITS,[SPLITS,…] [--migrate] [--split-by=SPLIT_BY; default="ip"] [GCLOUD_WIDE_FLAG …]_
+
+### To send all traffic to 'v2' of service 's1', run:
+  _$ gcloud app services set-traffic s1 --splits v2=1_
+### To split traffic evenly between 'v1' and 'v2' of service 's1', run:
+  _$ gcloud app services set-traffic s1 --splits v2=.5,v1=.5_
+### To split traffic across all services:
+  _$ gcloud app services set-traffic --splits v2=.5,v1=.5_
 
 
