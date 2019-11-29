@@ -39,6 +39,26 @@ Note: requires vTPM to be enabled.
 ### Pricing
 **On-demand price (USD)**  **Preemptible price 	**1 year commitment price** 3 year commitment price **
 
+
+
+SEND FEEDBACK
+Compute Engine 
+Documentation
+Live Migration
+Compute Engine offers live migration to keep your virtual machine instances running even when a host system event occurs, such as a software or hardware update. Compute Engine live migrates your running instances to another host in the same zone rather than requiring your VMs to be rebooted. This allows Google to perform maintenance that is integral to keeping infrastructure protected and reliable without interrupting any of your VMs.
+
+### Live migration keeps your instances running during:
+
+* Regular infrastructure maintenance and upgrades.
+* Network and power grid maintenance in the data centers.
+* Failed hardware such as memory, CPU, network interface cards, disks, power, and so on. This is done on a best-effort basis; if a hardware fails completely or otherwise prevents live migration, the VM crashes and restarts automatically and a hostError is logged.
+* Host OS and BIOS upgrades.
+* Security-related updates, with the need to respond quickly.
+* System configuration changes, including changing the size of the host root partition, for storage of the host image and packages.
+* Live migration does not change any attributes or properties of the VM itself. The live migration process just transfers a running VM from one host machine to another host machine within the same zone. All VM properties and attributes remain unchanged, including internal and external IP addresses, instance metadata, block storage data and volumes, OS and application state, network settings, network connections, and so on.
+
+### **You can't configure a preemptible instances to live migrate**.
+
 ***
 ### Example Command line
 **gcloud **beta **compute** --project=mynetworkcloudguru **instances create** instance-2 **--zone**=us-central1-a **--machine-type**=n1-standard-1 **--subnet**=default **--network**-**tier**=PREMIUM -**-maintenance-policy**=MIGRATE -**-service-account**=819380786883-compute@developer.gserviceaccount.com --scopes=https://www.googleapis.com/auth/devstorage.read_only,https://www.googleapis.com/auth/logging.write,https://www.googleapis.com/auth/monitoring.write,https://www.googleapis.com/auth/servicecontrol,https://www.googleapis.com/auth/service.management.readonly,https://www.googleapis.com/auth/trace.append **--image**=debian-9-stretch-v20191121 -**-image-project**=debian-cloud --boot-disk-size=10GB --boot-disk-type=pd-standard --boot-disk-device-name=instance-2 --reservation-affinity=any_
