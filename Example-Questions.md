@@ -217,3 +217,38 @@ This command lists the settings for the active configuration.
 
 Video for reference: Cloud SDK Configurations
 
+VPC Network Peering allows you to peer two VPC networks so that the VMs in the two networks can communicate via internal, private IP addresses. Which of the following is NOT true about Network Peering? Select One
+
+A A given VPC network can peer with multiple VPC networks
+B VPC Network Peering works with Compute Engine and App Engine Standard
+C VPC Network Peering works with Compute Engine and App Engine Flexible
+D Peering can be configured for one VPC network even before the other VPC network is created.
+ 
+
+B is correct
+
+You are currently in the GCP Platform Console. You would like to enable the Stackdriver Monitoring API  What is the process to get this accomplished? Select One
+
+A. Project > APIS and Services > Library > Enable Stackdriver Monitoring API
+B. To Enable Stackdriver Monitoring you must login to Stackdriver to do this
+C. Project > Region >  APIS and Services > Library > Enable Stackdriver Monitoring API
+D. Project > APIS and Services > Zone > Enable Stackdriver Monitoring API
+
+
+Correct Answer A Project > APIS and Services > Library > Enable Stackdriver Monitoring API​  https://support.google.com/cloud/answer/6158841?hl=en
+
+On the exam are some questions that test your knowledge of the console.
+
+Google Cloud Deployment Manager allows you to create and manage cloud resources with simple templates. What are some other features of Google Cloud Deployment Manager?  (Select One)
+
+NOTE  Expect a question on Cloud Deployment Manager on exam
+
+A Repeatable Deployment Process, Non-Declarative Language, Parallel Deployment, Schema Files
+B Repeatable Deployment Process, Declarative Language, Parallel Deployment, Schemaless Files
+C  Repeatable Deployment Process, Declarative Language, Parallel Deployment, Schema Files
+D  Repeatable Deployment Process, Declarative Language, Synchronous Deployment, Flat Files
+
+
+Answer C
+Repeatable Deployment Process, Declarative Language, Parallel Deployment​, Schema Files​
+
