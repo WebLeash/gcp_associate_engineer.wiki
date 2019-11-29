@@ -41,10 +41,7 @@ Note: requires vTPM to be enabled.
 
 
 
-SEND FEEDBACK
-Compute Engine 
-Documentation
-Live Migration
+### Live Migration
 Compute Engine offers live migration to keep your virtual machine instances running even when a host system event occurs, such as a software or hardware update. Compute Engine live migrates your running instances to another host in the same zone rather than requiring your VMs to be rebooted. This allows Google to perform maintenance that is integral to keeping infrastructure protected and reliable without interrupting any of your VMs.
 
 ### Live migration keeps your instances running during:
@@ -58,6 +55,9 @@ Compute Engine offers live migration to keep your virtual machine instances runn
 * Live migration does not change any attributes or properties of the VM itself. The live migration process just transfers a running VM from one host machine to another host machine within the same zone. All VM properties and attributes remain unchanged, including internal and external IP addresses, instance metadata, block storage data and volumes, OS and application state, network settings, network connections, and so on.
 
 ### **You can't configure a preemptible instances to live migrate**.
+
+### Live migration and GPUs
+Instances with GPUs attached cannot be live migrated. They must be set to terminate and optionally restart. Compute Engine offers a 60-minute notice before a VM instance with a GPU attached is terminated. To learn more about these maintenance event notices, read Getting live migration notices.
 
 ***
 ### Example Command line
