@@ -27,3 +27,20 @@ The standard environment is optimal for applications with the following characte
 * Intended to run for free or at very low cost, where you pay only for what you need and when you need it. For example, your application can scale to 0 instances when there is no traffic.
 * Experiences sudden and extreme spikes of traffic which require immediate scaling.
 
+## When to choose the flexible environment
+Application instances run within Docker containers on Compute Engine virtual machines (VM).
+
+Applications that receive consistent traffic, experience regular traffic fluctuations, or meet the parameters for scaling up and down gradually.
+
+The flexible environment is optimal for applications with the following characteristics:
+
+* Source code that is written in a version of any of the supported programming languages: 
+* Python, Java, Node.js, Go, Ruby, PHP, or .NET
+* Runs in a Docker container that includes a custom runtime or source code written in other programming languages.
+* Uses or depends on frameworks that include native code.
+* Accesses the resources or services of your Google Cloud Platform project that reside in the Compute Engine network.
+
+
+
+
+
