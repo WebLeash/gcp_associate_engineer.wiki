@@ -103,12 +103,12 @@ You can create a Deployment using the **kubectl run, kubectl apply, or kubectl c
 
 Once created, the Deployment ensures that the desired number of Pods are running and available at all times. The Deployment automatically replaces Pods that fail or are evicted from their nodes.
 
-■ 25 percent of the first 4GB of memory 
-■ 20 percent of the next 4GB of memory, up to 8GB 
-■ 10 percent of the next 8GB of memory, up to 16GB 
-■ 6 percent of the next 112GB of memory, up to 128GB 
-■ 2 percent of any memory above 128GB CPU resources are reserved as follows: 
-■ 6 percent of the first core ■ 1 percent of the next core (up to two cores) 
-■ 0.5 percent of the next two cores (up to four cores) 
-■ 0.25 percent of any cores above four cores
+* ■ 25 percent of the first 4GB of memory 
+* ■ 20 percent of the next 4GB of memory, up to 8GB 
+* ■ 10 percent of the next 8GB of memory, up to 16GB 
+* ■ 6 percent of the next 112GB of memory, up to 128GB 
+* ■ 2 percent of any memory above 128GB CPU resources are reserved as follows: 
+* ■ 6 percent of the first core ■ 1 percent of the next core (up to two cores) 
+* ■ 0.5 percent of the next two cores (up to four cores) 
+* ■ 0.25 percent of any cores above four cores
 
