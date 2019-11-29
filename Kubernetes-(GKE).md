@@ -26,7 +26,7 @@ Kubernetes Engine runs Certified Kubernetes ensuring portability across clouds a
 Use Migrate for Anthos to move and convert workloads directly into containers in Google Kubernetes Engine (GKE). Target workloads can include physical servers and VMs running on-premises, in Compute Engine, or in other clouds, giving you the flexibility to transform your existing infrastructure with ease. Best of all, Migrate for Anthos is available at no additional cost and it does not require an Anthos subscription.
 
 ### Create a cluster
-$ _gcloud container clusters create myClust_er
+$ gcloud container clusters create myCluster
 
 
 
