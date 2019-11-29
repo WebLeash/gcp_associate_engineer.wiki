@@ -96,3 +96,10 @@ app-970732273-wrwbq 1/1 Running 0 3m
 * **Succeeded**: All containers in the Pod have terminated successfully. Terminated Pods do not restart.
 * Failed: All containers in the Pod have terminated, and at least one container has terminated in failure. A container "fails" if it exits with a non-zero status.
 * **Unknown**: The state of the Pod cannot be determined.
+
+
+### Creating Deployments
+You can create a Deployment using the **kubectl run, kubectl apply, or kubectl create** commands.
+
+Once created, the Deployment ensures that the desired number of Pods are running and available at all times. The Deployment automatically replaces Pods that fail or are evicted from their nodes.
+
