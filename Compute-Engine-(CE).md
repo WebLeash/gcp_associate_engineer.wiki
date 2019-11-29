@@ -1,0 +1,27 @@
+### Low cost, automatic discounts
+Google bills in second-level increments, so you only pay for the compute time you use.
+
+### Predefined machine types
+Compute Engine offers predefined virtual machine configurations for every need from micro instances to instances with up to 160 vCPUs and 3.75 TB of memory.
+
+### Persistent disks
+Network storage, up to 64 TB in size, can be attached to VMs as persistent disks. You can create persistent disks in HDD or SSD formats. If a VM instance is terminated, its persistent disk retains data and can be attached to another instance. You can also take snapshots of your persistent disk and create new persistent disks from that snapshot.
+
+### Local SSD
+Compute Engine offers always-encrypted local solid-state drive (SSD) block storage. Unlike standard persistent disks, local SSDs are physically attached to the server hosting the virtual machine instance offering very high input/output operations per second (IOPS) and very low latency compared to persistent disks. Local SSD sizes up to **3 TB are available** for any VM with at least 1 vCPU.
+
+### Global load balancing
+Global load-balancing technology helps you distribute incoming requests across pools of instances across multiple regions, so you can achieve maximum performance, throughput, and availability at low cost.
+
+### Batch processing
+Cost-effectively run large compute and batch jobs using preemptible VMs. Fixed pricing and no contracts or reservations make it easy: simply check a box when you create the VM and turn them off when the work is done.
+
+### Compliance and security
+All data written to persistent disk in Compute Engine is encrypted on the fly and then transmitted and stored in encrypted form. Compute Engine has completed ISO 27001, SSAE-16, SOC 1, SOC 2, and SOC 3 certifications, demonstrating our 
+
+###Per-second billing
+Google bills in second-level increments. You pay only for the compute time that you use.
+
+### Shielded VM images
+ offer security features like UEFI-compliant firmware, Secure Boot, and vTPM-protected Measured Boot. Compute Engine automatically starts the VM instance after you create it.
+
