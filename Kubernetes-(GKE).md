@@ -25,6 +25,50 @@ Kubernetes Engine runs Certified Kubernetes ensuring portability across clouds a
 ### Migrate existing VMs directly into containers
 Use Migrate for Anthos to move and convert workloads directly into containers in Google Kubernetes Engine (GKE). Target workloads can include physical servers and VMs running on-premises, in Compute Engine, or in other clouds, giving you the flexibility to transform your existing infrastructure with ease. Best of all, Migrate for Anthos is available at no additional cost and it does not require an Anthos subscription.
 
+# KUBERNETES ENGINE FEATURES
+Run containerized applications on production-ready Kubernetes, managed by Google Cloud.
+
+### Identity & Access Management
+Control access in the cluster with your Google accounts and role permissions.
+### Hybrid Networking
+Reserve an IP address range for your cluster, allowing your cluster IPs to coexist with private network IPs via Google Cloud VPN.
+### Security and Compliance
+Kubernetes Engine is backed by Google security team of over 750 experts and is both HIPAA and PCI DSS 3.1 compliant.
+### Integrated Logging & Monitoring
+Enable Stackdriver Logging and Stackdriver Monitoring with simple checkbox configurations, making it easy to gain insight into how your application is running.
+### Auto Scale
+Automatically scale your application deployment up and down based on resource utilization (CPU, memory).
+### Auto Upgrade
+Automatically keep your cluster up to date with the latest release version of Kubernetes. Kubernetes release updates are quickly made available within Kubernetes Engine.
+### Auto Repair
+When auto repair is enabled, if a node fails a health check Kubernetes Engine initiates a repair process for that node.
+### Resource Limits
+Kubernetes allows you to specify how much CPU and memory (RAM) each Container needs, which is used to better organize workloads within your cluster.
+### Container Isolation
+Use GKE Sandbox for a second layer of defense between containerized workloads on Google Kubernetes Engine (GKE) for enhanced workload security.
+### Stateful Application Support
+Kubernetes Engine isn't just for 12-factor apps. You can attach persistent storage to containers, and even host complete databases.
+### Docker Image Support
+Kubernetes Engine supports the common Docker container format.
+### Fully Managed
+Kubernetes Engine clusters are fully managed by Google Site Reliability Engineers (SREs), ensuring your cluster is available and up-to-date.
+### OS Built for Containers
+Kubernetes Engine runs on Container-Optimized OS, a hardened OS built and managed by Google.
+Private Container Registry
+Integrating with Google Container Registry makes it easy to store and access your private Docker images.
+### Fast Consistent Builds
+Use Google Cloud Build to reliably deploy your containers on Kubernetes Engine without needing to setup authentication.
+### Workload Portability, on-premises and cloud
+Kubernetes Engine runs Certified Kubernetes, enabling workload portability to other Kubernetes platforms across clouds and on-premises.
+### GPU support
+Kubernetes Engine supports GPU and makes it easy to run ML, GPGPU, HPC, and other workloads that benefit from specialized hardware accelerators.
+### Built-in dashboard
+Cloud Console offers useful dashboards for your project's clusters and their resources. You can use these dashboards to view, inspect, manage, and delete resources in your clusters.
+
+
+
+
+
 ### Create a cluster
 $ gcloud container clusters create myCluster
 
