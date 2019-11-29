@@ -89,3 +89,10 @@ $ kubectl get pods
 NAME READY STATUS RESTARTS AGE
 app-970732273-1j2lw 1/1 Running 0 4m
 app-970732273-wrwbq 1/1 Running 0 3m
+
+*** Pending**: Pod has been created and accepted by the cluster, but one or more of its containers are not yet running. This phase includes time spent being scheduled on a node and downloading images.
+* **Running**: Pod has been bound to a node, and all of the containers have been created. At least one container is running, is in the process of starting, or is restarting.
+*** Succeeded**: All containers in the Pod have terminated successfully. Terminated Pods do not restart.
+* **Failed**: All containers in the Pod have terminated, and at least one container has terminated in failure. A container "fails" if it exits with a non-zero status.
+* **Unknown**: The state of the Pod cannot be determined.
+
