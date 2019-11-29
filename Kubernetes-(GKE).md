@@ -28,6 +28,18 @@ Use Migrate for Anthos to move and convert workloads directly into containers in
 ### Create a cluster
 $ gcloud container clusters create myCluster
 
+### SPIN UP A DEPLOYMENT FROM GOOGLE CONTAINER REGISTRY.
+$ kubectl run app --image gcr.io/google-samples/hello-app:1.0
 
+### SCALE DEPLOYMENT.
+We should scale up the deployment across three pods for redundancy@
+$ kubectl scale deployment app --replicas 3
 
+###  OPEN PORTS.
+Now that the website is deployed, we are ready to open it up to the world:
+$ kubectl expose deployment app --port 80 --type=LoadBalancer
 
+$ kubectl get pods
+NAME READY STATUS RESTARTS AGE
+app-970732273-1j2lw 1/1 Running 0 4m
+app-970732273-wrwbq 1/1 Running 0 3m
