@@ -46,3 +46,7 @@ Compute Engine automatically encrypts your data before it travels outside of you
 
 Just like persistent disks, you can encrypt buckets with your own encryption keys.
 
+# Filestore: High performance file storage for Google Cloud users.
+
+Client VMs must be in the same Google Cloud project and VPC network as the Cloud Filestore instance. To learn how to mount file shares on remote clients, such as an on-premises terminal or VM, see Mounting file shares on clients in a remote network.
+
