@@ -70,7 +70,7 @@ Only pay for the storage and compute resources you use, thanks to BigQuery’s s
 
 
 
-# ### # ### Cloud Bigtable
+# Cloud Bigtable
 A petabyte-scale, fully managed NoSQL database service for large analytical and operational workloads.
 
 ### Low latency, massively scalable NoSQL
