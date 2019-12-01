@@ -92,3 +92,15 @@ Because we manage the database and handle the configuring and tuning, you can fo
 Cloud Bigtable is built to integrate with the Apache® ecosystem and other Google Cloud products. Within the GCP ecosystem, BigQuery can query data stored in a Cloud Bigtable database, and you can use Cloud Dataflow to process data that is stored in Cloud Bigtable or to store the output of your Cloud Dataflow pipeline. Cloud Bigtable support for the HBase API enables an interface with a range of capabilities such as Apache Beam® for data processing, JanusGraph® for graph-based analysis, and OpenTSDBTM for time-series analysis.
 
 For more details on the range of Cloud Bigtable integrations, please refer to the Integrations with Cloud Bigtable section of the Cloud Bigtable documentation.
+
+# CLOUD DATASTORE
+Cloud Datastore is a highly-scalable NoSQL database for your web and mobile applications
+
+### Highly Scalable NoSQL Database
+Cloud Datastore is a highly-scalable NoSQL database for your applications. Cloud Datastore automatically handles sharding and replication, providing you with a highly available and durable database that scales automatically to handle your applications' load. Cloud Datastore provides a myriad of capabilities such as ACID transactions, SQL-like queries, indexes and much more.
+
+### Simple & Integrated
+With Cloud Datastore's RESTful interface, data can easily be accessed by any deployment target. You can build solutions that span across App Engine and Compute Engine, and rely on Cloud Datastore as the integration point.
+
+### Easy to Use Query Language
+Datastore is a schemaless database, which allows you to worry less about making changes to your underlying data structure as your application evolves. Datastore provides a powerful query engine that allows you to search for data across multiple properties and sort as needed.
