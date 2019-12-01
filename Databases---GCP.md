@@ -104,3 +104,12 @@ With Cloud Datastore's RESTful interface, data can easily be accessed by any dep
 
 ### Easy to Use Query Language
 Datastore is a schemaless database, which allows you to worry less about making changes to your underlying data structure as your application evolves. Datastore provides a powerful query engine that allows you to search for data across multiple properties and sort as needed.
+
+### Choose a Database: Cloud Firestore or Realtime Database
+Firebase offers two cloud-based, client-accessible database solutions that support realtime data syncing:
+
+* Cloud Firestore is Firebase's newest database for mobile app development. It builds on the successes of the Realtime Database with a new, more intuitive data model. Cloud Firestore also features richer, faster queries and scales further than the Realtime Database.
+
+* Realtime Database is Firebase's original database. It's an efficient, low-latency solution for mobile apps that require synced states across clients in realtime.
+
+
