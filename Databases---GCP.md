@@ -19,3 +19,4 @@ Easily configure replication and backups to protect your data. Go further by ena
 ### Discounts without lock-in
 Cloud SQL offers per-second billing, automatic sustained-use discounts, and instance sizes to fit any budget. Database instances are easy to stop and start. There is no up-front commitment, and with sustained-use discounts, you’ll automatically get discounted prices for databases that run continuously.
 
+https://youtu.be/qVgzP3PsXFw
