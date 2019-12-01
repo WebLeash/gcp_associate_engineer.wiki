@@ -1,4 +1,4 @@
-# ### Cloud SQL
+# Cloud SQL
 Fully managed database service for MySQL, PostgreSQL, and SQL Server.
 
 ### Fully managed relational database services
