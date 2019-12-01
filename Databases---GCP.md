@@ -1,4 +1,4 @@
-### Cloud SQL
+# ### Cloud SQL
 Fully managed database service for MySQL, PostgreSQL, and SQL Server.
 
 ### Fully managed relational database services
@@ -48,3 +48,47 @@ Cloud Spanner is battle tested by Google's own mission-critical applications and
 
 ### Get Comprehensive Security and Control
 Google-grade security includes encryption by default in transit and at rest, granular identity & access management, comprehensive audit logging, custom-manufactured hardware, hardware tracking and disposal, and the Google-owned and controlled global network. Learn more about Google Cloud Platform's comprehensive security architecture.
+
+
+# BigQuery
+BigQuery is a serverless, highly-scalable, and cost-effective cloud data warehouse with an in-memory BI Engine and AI Platform built in.
+
+# Get up and running fast
+Set up your data warehouse in seconds and start to query data immediately. BigQuery runs blazing-fast SQL queries on gigabytes to petabytes of data and makes it easy to join public or commercial datasets with your data. Train an ML model in minutes or drive geospatial analysis with plain SQL. Ingest streaming data and visualize insights. Eliminate the time-consuming work of provisioning resources and reduce your downtime with a serverless infrastructure that handles all ongoing maintenance, including patches and upgrades. BigQuery uses familiar ANSI-compliant SQL and provides ODBC and JDBC drivers to make integration with your data fast and easy.
+
+# Scale seamlessly
+BigQuery separates storage and compute to enable elastic scaling that streamlines capacity planning for data warehouses. BigQuery meets the challenges of real-time analytics by leveraging Google’s serverless infrastructure that uses automatic scaling and high-performance streaming ingestion to load data. BigQuery’s managed columnar storage, massively parallel execution, and automatic performance optimizations empower users to quickly and simultaneously analyze data from your cloud data lake regardless of the number of users or data size.
+
+### Accelerate your insights with powerful analysis
+Gain a full view of all your data with seamless queries of data stored in BigQuery’s managed columnar storage, Cloud Storage, Cloud Bigtable, Sheets, and Drive. BigQuery integrates with existing ETL tools like Informatica and Talend to enrich your data with DTS. BigQuery supports popular BI tools like Tableau, MicroStrategy, Looker, and Data Studio out of the box, so anyone can easily create stunning reports and dashboards. Automatically ingest and visualize Google Ads and marketing data using BigQuery Data Transfer Service to set up a high-powered marketing data warehouse in just a few clicks. Through BigQuery Data Transfer Service, users also gain access to data connectors that help you easily transfer data from Teradata and Amazon S3 to BigQuery.
+
+### Protect your business data and investments
+BigQuery makes it easy to maintain a strong security and governance foundation. Eliminate data operation burdens with automatic data replication for disaster recovery and high availability of processing for no additional charge. BigQuery offers a 99.9% SLA subject to terms here and adheres to the Privacy Shield Principles.
+
+### Control costs and reduce TCO
+Only pay for the storage and compute resources you use, thanks to BigQuery’s serverless architecture. BigQuery’s separation of storage and compute makes it easy to scale independently and endlessly on demand, resulting in low-cost, economical storage. BigQuery can lower the total cost of ownership by 56%–88%.
+
+
+
+# ### # ### Cloud Bigtable
+A petabyte-scale, fully managed NoSQL database service for large analytical and operational workloads.
+
+### Low latency, massively scalable NoSQL
+Ideal for ad tech, fintech, and IoT, Cloud Bigtable offers consistent sub-10ms latency. Replication provides higher availability, higher durability, and resilience in the face of zonal failures. Cloud Bigtable is designed with a storage engine for machine learning applications and provides easy integration with open source big data tools.
+
+### Fast and performant
+Use Cloud Bigtable as the storage engine for large-scale, low-latency applications as well as throughput-intensive data processing and analytics.
+
+### Seamless scaling and replication
+Provision and scale to hundreds of petabytes and smoothly handle millions of operations per second. Changes to the deployment configuration are immediate, so there’s no downtime during reconfiguration. Replication adds high availability for live serving apps, and workload isolation for serving vs. analytics.
+
+### Simple and integrated
+Cloud Bigtable integrates easily with popular big data tools like Hadoop, Cloud Dataflow, and Cloud Dataproc. Plus, Cloud Bigtable supports the open source industry standard HBase API, which makes it easy for your development teams to get started.
+
+### Fully managed
+Because we manage the database and handle the configuring and tuning, you can focus on developing applications.
+
+# Integrations
+Cloud Bigtable is built to integrate with the Apache® ecosystem and other Google Cloud products. Within the GCP ecosystem, BigQuery can query data stored in a Cloud Bigtable database, and you can use Cloud Dataflow to process data that is stored in Cloud Bigtable or to store the output of your Cloud Dataflow pipeline. Cloud Bigtable support for the HBase API enables an interface with a range of capabilities such as Apache Beam® for data processing, JanusGraph® for graph-based analysis, and OpenTSDBTM for time-series analysis.
+
+For more details on the range of Cloud Bigtable integrations, please refer to the Integrations with Cloud Bigtable section of the Cloud Bigtable documentation.
